@@ -4,9 +4,9 @@
 
 ### Model Rules of Professional Conduct 
 
-::: {.legalcode}
-
 #### Rule 1.1 -- Competence
+
+::: {.legalcode}
 
 - A lawyer shall provide competent representation to a client. Competent representation requires the legal knowledge, skill, thoroughness and preparation reasonably necessary for the representation.
 
@@ -32,11 +32,19 @@ _Maintaining Competence_
 
 - 8\. To maintain the requisite knowledge and skill, a lawyer should keep abreast of changes in the law and its practice, including the benefits and risks associated with relevant technology, engage in continuing study and education and comply with all continuing legal education requirements to which the lawyer is subject.
 
+:::
+
 #### Rule 1.3 -- Diligence
+
+::: {.legalcode}
 
 - A lawyer shall act with reasonable diligence and promptness in representing a client.
 
+:::
+
 #### Rule 1.4 -- Communication
+
+::: {.legalcode}
 
 - (a\) A lawyer shall:
 	- (1\) promptly inform the client of any decision or circumstance with respect to which the client's informed consent, as defined in Rule 1.0(e), is required by these Rules;
@@ -46,18 +54,25 @@ _Maintaining Competence_
 	- (5\) consult with the client about any relevant limitation on the lawyer's conduct when the lawyer knows that the client expects assistance not permitted by the Rules of Professional Conduct or other law.
 - (b\) A lawyer shall explain a matter to the extent reasonably necessary to permit the client to make informed decisions regarding the representation.
 
+:::
+
 #### Rule 2.1 -- Advisor
+
+::: {.legalcode}
 
 - In representing a client, a lawyer shall exercise independent professional judgment and render candid advice. In rendering advice, a lawyer may refer not only to law but to other considerations such as moral, economic, social and political factors, that may be relevant to the client's situation.
 
+:::
+
 #### Rule 2.3 -- Evaluation for Use by Third Persons
+
+::: {.legalcode}
 
 - (a\) A lawyer may provide an evaluation of a matter affecting a client for the use of someone other than the client if the lawyer reasonably believes that making the evaluation is compatible with other aspects of the lawyer's relationship with the client.
 - (b\) When the lawyer knows or reasonably should know that the evaluation is likely to affect the client's interests materially and adversely, the lawyer shall not provide the evaluation unless the client gives informed consent.
 - (c\) Except as disclosure is authorized in connection with a report of an evaluation, information relating to the evaluation is otherwise protected by Rule 1.6.
 
 :::
-
 
 ## Malpractice
 
@@ -152,9 +167,9 @@ The term "legal malpractice" is sometimes used generally to refer to any claim a
 
 ### Model Rules of Professional Conduct
 
-::: {.legalcode}
-
 #### Rule 1.8 -- Current Clients: Specific Rules
+
+::: {.legalcode}
 
 - (h\) A lawyer shall not:
 	- (1\) make an agreement prospectively limiting the lawyer's liability to a client for malpractice unless the client is independently represented in making the agreement; or

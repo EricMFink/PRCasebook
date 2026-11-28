@@ -23,7 +23,7 @@ book:
             href:  https://github.com/EricMFink/PR/issues/new
           - text: View source code
             href:  https://github.com/EricMFink/PR
-    collapse-level: 1
+    collapse-level: 4
   chapters: 
     - href: index.qmd
       text: Home
@@ -67,7 +67,7 @@ format:
     number-sections: true
     number-depth: 2
     toc-location: left
-    toc-depth: 3
+    toc-depth: 4
     callout-icon: false
     lightbox: true
     include-in-header:
